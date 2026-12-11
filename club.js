@@ -6,5 +6,5 @@ window.CRR_CLUB = {
   org: "City SC Frederick",
   type: "club",
   form: "",
-  send: ""
+  send: "https://script.google.com/macros/s/AKfycbylNKUwRMZGzXLaGCSoP0TWNN241BMVNJUjU5hUwR7NhzoXBlZOcVtv_DxfchqWcGqC6A/exec"
 };
